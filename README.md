@@ -97,16 +97,18 @@ O frontend é responsável pela interface e interação com os usuários. O back
 
 5.1 Diagrama da arquitetura
 
+
+```mermaid
 flowchart TD
-    A[Usuário] --> B[Frontend - React]
+    A[Usuário] --> B[Frontend React]
     B --> C[tRPC]
-    C --> D[Backend - Node.js e Express]
+    C --> D[Backend Node.js e Express]
     D --> E[Regras de negócio]
     E --> F[Supabase]
     F --> G[(PostgreSQL)]
     F --> H[Supabase Storage]
-    D --> I[Serviço de e-mail - Gmail SMTP]
-    D --> J[BrasilAPI - Consulta de CNPJ]
+```
+
 
 5.2 Estrutura de pastas
 
