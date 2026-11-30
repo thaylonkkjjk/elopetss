@@ -97,8 +97,6 @@ O frontend é responsável pela interface e interação com os usuários. O back
 
 5.1 Diagrama da arquitetura
 
-
-```mermaid
 flowchart TD
     A[Usuário] --> B[Frontend React]
     B --> C[tRPC]
@@ -107,8 +105,6 @@ flowchart TD
     E --> F[Supabase]
     F --> G[(PostgreSQL)]
     F --> H[Supabase Storage]
-```
-
 
 5.2 Estrutura de pastas
 
@@ -632,7 +628,7 @@ Projeto: Mundo ONG
 
 Professor(a) auxiliar: Juliet
 
-Integrantes do grupo
+Integrantes do grupo:
 
 1. Thaylon Nascimento dos Santos
 2. Mateus Dias Rolim
