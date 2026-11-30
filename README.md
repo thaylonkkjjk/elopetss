@@ -27,7 +27,7 @@ A adoção não é realizada diretamente pelo sistema. A plataforma apresenta as
 
 3. Funcionalidades
 
-Visitantes
+3.1 Visitantes
 
 - Visualizar animais disponíveis para adoção.
 - Pesquisar publicações por nome, raça e cidade.
@@ -37,7 +37,7 @@ Visitantes
 - Consultar os meios de contato das organizações.
 - Denunciar publicações.
 
-ONGs
+3.2 ONGs
 
 - Realizar cadastro na plataforma.
 - Consultar dados da empresa pelo CNPJ.
@@ -51,7 +51,7 @@ ONGs
 - Enviar imagens para as publicações e para o perfil.
 - Recuperar a senha por código enviado ao e-mail.
 
-Administradores
+3.3 Administradores
 
 - Acessar o painel administrativo.
 - Visualizar solicitações de cadastro.
@@ -95,6 +95,8 @@ O projeto utiliza uma arquitetura dividida em frontend, backend e banco de dados
 
 O frontend é responsável pela interface e interação com os usuários. O backend processa as solicitações, executa as regras de negócio e realiza a comunicação com o Supabase por meio das funções de acesso aos dados.
 
+5.1 Diagrama da arquitetura
+
 flowchart TD
     A[Usuário] --> B[Frontend - React]
     B --> C[tRPC]
@@ -106,7 +108,7 @@ flowchart TD
     D --> I[Serviço de e-mail - Gmail SMTP]
     D --> J[BrasilAPI - Consulta de CNPJ]
 
-5.1 Estrutura de pastas
+5.2 Estrutura de pastas
 
 Mundo Ong/
 │
@@ -158,12 +160,15 @@ Descrição das pastas:
 flowchart TD
     A([Início]) --> B[Acessar o Mundo ONG]
     B --> C{Tipo de usuário}
+
     C -->|Visitante| D[Visualizar adoções e pedidos de ajuda]
     D --> E[Consultar informações da ONG]
     E --> F[Entrar em contato com a organização]
+
     C -->|ONG| G[Realizar login]
     G --> H[Acessar painel da ONG]
     H --> I[Gerenciar perfil e publicações]
+
     C -->|Administrador| J[Realizar login administrativo]
     J --> K[Acessar painel administrativo]
     K --> L[Gerenciar ONGs, publicações e denúncias]
@@ -181,9 +186,11 @@ flowchart TD
     H --> I[ONG confirma o e-mail]
     I --> J[Cadastro aguarda análise administrativa]
     J --> K{Administrador analisa}
+
     K -->|Aprovado| L[Cadastro transferido para ongs_approved]
     L --> M[ONG recebe e-mail de aprovação]
     M --> N[ONG pode acessar o painel]
+
     K -->|Rejeitado| O[Cadastro rejeitado]
 
 6.3 Fluxo de publicação
@@ -193,10 +200,13 @@ flowchart TD
     B --> C[Acessa o painel]
     C --> D[Seleciona criar publicação]
     D --> E{Tipo de publicação}
+
     E -->|Adoção| F[Preenche informações do animal]
     E -->|Pedido de ajuda| G[Preenche informações da necessidade]
+
     F --> H[Adiciona descrição e imagem]
     G --> H
+
     H --> I[Publicação salva no Supabase]
     I --> J[Publicação aparece nas páginas públicas]
     J --> K([Fim])
@@ -211,8 +221,10 @@ flowchart TD
     E --> F[Administrador acessa o painel]
     F --> G[Consulta as denúncias]
     G --> H{Publicação apresenta problema?}
+
     H -->|Sim| I[Administrador pode remover a publicação]
     H -->|Não| J[Publicação permanece ativa]
+
     I --> K([Fim])
     J --> K
 
@@ -240,9 +252,9 @@ Tabela| Finalidade
 O diagrama abaixo foi elaborado com base nas colunas e nos relacionamentos consultados diretamente no Supabase.
 
 erDiagram
-    ONGS_APPROVED ||--o{ ONG_POSTS : "possui"
-    ONGS_APPROVED ||--o{ ONG_CONTACT_METHODS : "possui"
-    ONG_POSTS ||--o{ POST_REPORTS : "recebe"
+    ONGS_APPROVED ||--o{ ONG_POSTS : possui
+    ONGS_APPROVED ||--o{ ONG_CONTACT_METHODS : possui
+    ONG_POSTS ||--o{ POST_REPORTS : recebe
 
     ONGS_PENDING {
         uuid id PK
