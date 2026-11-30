@@ -181,6 +181,7 @@ flowchart TD
 
 ### 6.2 Fluxo de cadastro e aprovação de ONG
 
+````text
 ```mermaid
 flowchart TD
     A([Início]) --> B[ONG acessa o formulário de cadastro]
