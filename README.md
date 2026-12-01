@@ -671,12 +671,12 @@ Por meio da divulgação de pedidos de ajuda e da disponibilização dos contato
 
 **Integrantes do grupo:**
 
-1. Thaylon Nascimento dos Santos
-2. Mateus Dias Rolim
-3. Guilherme Borges Coimbra
-4. Eduardo Souza Lima
-5. Tamires Lemos Nogueira
-6. Diego Alves Guimarães
+1. Thaylon 
+2. Mateus 
+3. Guilherme 
+4. Eduardo Souza
+5. Tamires 
+6. Diego 
 
 **Ano:** 2026
 
