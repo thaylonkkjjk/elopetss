@@ -673,7 +673,7 @@ Por meio da divulgação de pedidos de ajuda e da disponibilização dos contato
 
 1. Thaylon 
 2. Mateus 
-3. Guilherme 
+3. Guilherme Borges
 4. Eduardo Souza
 5. Tamires 
 6. Diego 
