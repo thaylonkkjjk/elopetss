@@ -876,12 +876,9 @@ Esses pontos podem ser considerados em futuras atualizações do projeto.
 Entre as possibilidades de evolução do Mundo ONG estão:
 
 - Aprimorar a segurança do gerenciamento de administradores.
-- Implementar estatísticas reais na página inicial.
 - Desenvolver um sistema de notificações.
-- Melhorar os filtros e mecanismos de pesquisa.
 - Ampliar os recursos de acessibilidade.
 - Criar relatórios administrativos mais detalhados.
-- Implementar novas ferramentas de acompanhamento das publicações.
 - Aprimorar os recursos de comunicação entre visitantes e organizações.
 
 ---
