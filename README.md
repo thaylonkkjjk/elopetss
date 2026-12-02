@@ -960,7 +960,7 @@ Por meio da divulgação de pedidos de ajuda e da disponibilização dos contato
 
 ## 18. Considerações finais
 
-O desenvolvimento do Mundo ONG representa a aplicação dos conhecimentos adquiridos durante o curso Técnico em Desenvolvimento de Sistemas, envolvendo desenvolvimento frontend, backend, banco de dados, integração com serviços externos e organização de sistemas web.
+O desenvolvimento do Mundo ONG representa a aplicação dos conhecimentos adquiridos durante o curso Técnico em Desenvolvimento de Sistemas, envolvendo desenvolvimento  frontend, backend, banco de dados, integração com serviços externos e organização de sistemas web.
 
 A plataforma reúne recursos para aproximar ONGs de proteção animal da comunidade, facilitando a divulgação de animais para adoção e de pedidos de ajuda.
 
