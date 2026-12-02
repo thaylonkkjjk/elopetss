@@ -682,67 +682,10 @@ A página de gerenciamento de administradores (`/ssenhas`) ta        text type
     }
 ```
 
-### 7.2 Relacionamentos confirmados
-
-Foram identificadas três chaves estrangeiras cadastradas no Supabase:
-
-| Tabela de origem | Coluna | Tabela referenciada | Coluna |
-|---|---|---|---|
-| `ong_posts` | `ong_id` | `ongs_approved` | `id` |
-| `ong_contact_methods` | `ong_id` | `ongs_approved` | `id` |
-| `post_reports` | `post_id` | `ong_posts` | `id` |
-
-Observação: as demais tabelas também aparecem no DER, mas não possuem relacionamentos por chave estrangeira identificados nas consultas realizadas. Por isso, não foram desenhadas ligações adicionais. A ausência de uma chave estrangeira cadastrada não significa necessariamente que não exista uma relação lógica utilizada pela aplicação.
-
-### 7.3 Tipos de dados utilizados
-
-| Tipo | Descrição |
-|---|---|
-| `uuid` | Identificadores únicos dos registros. |
-| `text` | Armazenamento de textos. |
-| `character varying` | Armazenamento de textos com tamanho variável. |
-| `boolean` | Valores verdadeiro ou falso. |
-| `integer` | Valores numéricos inteiros. |
-| `timestamp without time zone` | Data e hora sem informação de fuso horário. |
-| `timestamp with time zone` | Data e hora com informação de fuso horário. |
-| `jsonb` | Armazenamento de dados estruturados em formato JSON. |
-
-### 7.4 Armazenamento de imagens
-
-O projeto utiliza o Supabase Storage para armazenar imagens de publicações, banners e fotos de perfil das ONGs.
-
-O bucket utilizado é:
-
-`elopets-images`
-
-As imagens são enviadas pelo backend e suas URLs são armazenadas nos registros correspondentes.
-
----
-
-## 8. Autenticação e segurança
-
-O sistema possui autenticação separada para ONGs e administradores.
-
-Entre os recursos implementados estão:
-
-- Senhas armazenadas com hash utilizando bcrypt.
-- Cookies de sessão com configuração `httpOnly`.
-- Controle de acesso para operações administrativas.
-- Verificação de propriedade das publicações antes de permitir alterações.
-- Confirmação de e-mail por código.
-- Recuperação de senha por código enviado ao e-mail.
-- Validação de CPF e CNPJ.
-- Remoção de informações sensíveis das respostas públicas das ONGs.
-- Registro de histórico de login e ações administrativas.
-
-O código também utiliza verificações internas para garantir que uma ONG só possa editar ou excluir suas próprias publicações, salvo operações realizadas por administradores autorizados.
-
-**Observação técnica:** a implementação atual descrita no código utiliza um cookie com dados de sessão codificados em Base64. Base64 não é criptografia nem assinatura digital. A proteção de autorização depende das verificações realizadas no backend.
-
 ---
 
 
-## 9. Rotas da aplicação
+### 9. Rotas da aplicação
 
 | Rota | Funcionalidade |
 |---|---|
@@ -763,7 +706,7 @@ O código também utiliza verificações internas para garantir que uma ONG só 
 
 ---
 
-## 10. Serviços externos
+### 10. Serviços externos
 
 ### Supabase
 
