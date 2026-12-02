@@ -266,7 +266,26 @@ Descrição das pastas:
 
 * `server/_core/`: reúne a infraestrutura do servidor, como inicialização, contexto, cookies, ambiente e integração com Vite.
 
-* `server/routers/`: contém os procedimentos da API.
+* `server/routers/`
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+* : contém os procedimentos da API.
 
 * `server/supabase.ts`: concentra as operações de acesso ao banco de dados e ao armazenamento.
 
@@ -614,7 +633,9 @@ Os códigos utilizados nos fluxos de confirmação, recuperação de senha e alt
 
 Na implementação atual, os dados do cookie de sessão são codificados em Base64. Base64 é uma forma de codificação, não uma criptografia nem uma assinatura digital. Por isso, essa implementação deve ser considerada uma limitação de segurança e pode ser aprimorada com um mecanismo de sessão assinado e validado criptograficamente no servidor.
 
-A página de gerenciamento de administradores (`/ssenhas`) ta        text type
+A página de gerenciamento de administradores (`/ssenhas`)        
+```bash
+        text type
         text title
         text description
         text items
@@ -684,8 +705,7 @@ A página de gerenciamento de administradores (`/ssenhas`) ta        text type
 
 ---
 
-
-### 9. Rotas da aplicação
+## 9. Rotas da aplicação
 
 | Rota | Funcionalidade |
 |---|---|
@@ -706,7 +726,7 @@ A página de gerenciamento de administradores (`/ssenhas`) ta        text type
 
 ---
 
-### 10. Serviços externos
+## 10. Serviços externos
 
 ### Supabase
 
@@ -716,7 +736,7 @@ Responsável pelo banco de dados PostgreSQL e pelo armazenamento de imagens.
 
 Utilizada para consultar informações de empresas por meio do CNPJ durante o cadastro de uma ONG.
 
-### Brevio (via SMPT)
+### Brevo (via SMTP)
 
 Utilizado para envio de mensagens de confirmação de e-mail, aprovação de cadastro, recuperação de senha e confirmação de alterações de perfil.
 
