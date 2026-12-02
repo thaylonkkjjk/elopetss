@@ -497,7 +497,7 @@ Responsável pelo banco de dados PostgreSQL e pelo armazenamento de imagens.
 
 Utilizada para consultar informações de empresas por meio do CNPJ durante o cadastro de uma ONG.
 
-### Gmail SMTP
+### Brevio (via SMPT)
 
 Utilizado para envio de mensagens de confirmação de e-mail, aprovação de cadastro, recuperação de senha e confirmação de alterações de perfil.
 
