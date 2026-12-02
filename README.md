@@ -84,7 +84,7 @@ A adoção não é realizada diretamente pelo sistema. A plataforma apresenta as
 | Banco de dados | PostgreSQL |
 | Banco e armazenamento | Supabase |
 | Autenticação e senhas | Cookies de sessão e bcrypt |
-| Envio de e-mails | Nodemailer e Gmail SMTP |
+| Envio de e-mails | Brevio (SMTP) |
 | Consulta de CNPJ | BrasilAPI |
 | Testes | Vitest |
 | Hospedagem | Render |
