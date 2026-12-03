@@ -267,24 +267,7 @@ Descrição das pastas:
 * `server/_core/`: reúne a infraestrutura do servidor, como inicialização, contexto, cookies, ambiente e integração com Vite.
 
 * `server/routers/`
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
+  
 * : contém os procedimentos da API.
 
 * `server/supabase.ts`: concentra as operações de acesso ao banco de dados e ao armazenamento.
@@ -907,12 +890,11 @@ Por meio da divulgação de pedidos de ajuda e da disponibilização dos contato
 
 **Integrantes do grupo:**
 
-1. Thaylon 
-2. Mateus 
-3. Guilherme Borges
-4. Eduardo Souza
-5. Tamires 
-6. Diego 
+1. Thaylon Nascimento dos Santos
+3. Mateus Dias Rolim
+4. Guilherme Borges Coimbra
+5. Eduardo Souza Lima
+6. Tamires Lemos Nogueira
 
 **Ano:** 2026
 
